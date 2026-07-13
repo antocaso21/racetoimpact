@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://antocaso21.github.io/racetoimpact/sitemap.xml
